@@ -34,12 +34,12 @@ export function Header() {
 
   return (
     <>
-      <div className="bg-leaf-950 text-cream-100">
+      {/* <div className="bg-leaf-950 text-cream-100">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-2 text-[11px] sm:px-6 lg:px-8">
           <p>{t("announcement.left")}</p>
           <p className="hidden sm:block">{t("announcement.right")}</p>
         </div>
-      </div>
+      </div> */}
       <header className="sticky top-0 z-50 border-b border-stone-200/80 bg-cream-50/95 backdrop-blur">
         <div className="mx-auto flex max-w-7xl items-center gap-4 px-4 py-3 sm:px-6 lg:px-8">
           <button className="lg:hidden" onClick={() => setOpen(true)} aria-label="Open menu">
