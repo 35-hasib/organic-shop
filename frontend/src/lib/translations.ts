@@ -41,7 +41,7 @@ export const translations = {
   "common.status": ["Status", "স্ট্যাটাস"],
   "common.date": ["Date", "তারিখ"],
   "common.actions": ["Actions", "কার্যক্রম"],
-  "home.heroFallbackTitle": ["Pure food from trusted farms", "বিশ্বস্ত খামার থেকে খাঁটি খাবার"],
+  "home.heroFallbackTitle": ["Traditional Bangladeshi Gur", "খাঁটি দেশি গুড়"],
   "home.heroFallbackSubtitle": ["Pure gur, doi, dudh, ghee and traditional dairy products, delivered with care.", "খাঁটি গুড়, দই, দুধ, ঘি ও ঐতিহ্যবাহী দুগ্ধজাত পণ্য, যত্নে আপনার দরজায়।"],
   "home.introTitle": ["Organic food from trusted Bangladeshi farms", "বিশ্বস্ত বাংলাদেশি খামার থেকে জৈব খাবার"],
   "home.introText1": ["Organic Shop Bangladesh brings pure honey, deshi ghee, gur, doi, dudh, cold-pressed mustard and coconut oils, traditional spices, rice, lentils, fruits and vegetables to families across Bangladesh.", "অর্গানিক শপ বাংলাদেশ সারা দেশের পরিবারগুলোর কাছে খাঁটি মধু, দেশি ঘি, গুড়, দই, দুধ, কোল্ড-প্রেসড সরিষা ও নারকেল তেল, ঐতিহ্যবাহী মসলা, চাল, ডাল, ফল ও সবজি পৌঁছে দেয়।"],

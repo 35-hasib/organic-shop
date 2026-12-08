@@ -12,7 +12,7 @@ import { useSeo } from "../lib/seo";
 export function Home() {
   const { t, lang, pick } = useLanguage();
   useSeo({
-    title: "Organic Shop Bangladesh | Pure Food from Trusted Farms",
+    title: "Organic Shop Bangladesh | Traditional Bangladeshi Gur",
     description: "Organic Shop Bangladesh delivers pure honey, deshi ghee, gur, doi, dudh, cold-pressed oils, spices, rice, lentils and fresh organic food nationwide.",
     canonicalPath: "/",
   });
